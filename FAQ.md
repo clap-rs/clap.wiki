@@ -1,6 +1,3 @@
-Usage
------
-
 * [Why use `clap` instead of `docopt` or `getopts`?](https://github.com/kbknapp/clap-rs/wiki/FAQ#why-use-clap-instead-of-docopt-or-getopts)
  - [Reason to use `clap`](https://github.com/kbknapp/clap-rs/wiki/FAQ#reasons-to-use-clap)
  - [Reasons to use `docopt`](https://github.com/kbknapp/clap-rs/wiki/FAQ#reasons-to-docopt)
@@ -10,6 +7,10 @@ Usage
 * [Do `App` and `Arg` really need so many lifetimes? Can't they all just be bound to one? Why not just own `String`s?](https://github.com/kbknapp/clap-rs/wiki/FAQ#do-app-and-arg-really-need-so-many-lifetimes-cant-they-all-just-be-bound-to-one-why-not-just-own-strings)
 
 ---
+
+Usage
+-----
+
 
 ### Why use `clap` instead of `docopt` or `getopts`?
 **Disclaimer:** This question is not meant to criticize any other argument parsing library. We all have our strengths and weaknesses.  When in doubt, try them all!
