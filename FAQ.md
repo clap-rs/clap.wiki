@@ -1,3 +1,6 @@
+Usage
+-----
+
 * [Why use `clap` instead of `docopt` or `getopts`?](https://github.com/kbknapp/clap-rs/wiki/FAQ#why-use-clap-instead-of-docopt-or-getopts)
  - [Reason to use `clap`](https://github.com/kbknapp/clap-rs/wiki/FAQ#reasons-to-use-clap)
  - [Reasons to use `docopt`](https://github.com/kbknapp/clap-rs/wiki/FAQ#reasons-to-docopt)
@@ -30,12 +33,6 @@ This question has a two part answer; one for when you should use `clap` and anot
  * You need absolutely as few allocations as possible and don't mind implementing nearly everything yourself
  * You want to a portion of the arg parsing process to be very custom (again, implementing the details yourself)
 
-### Do App and Arg really need so many lifetimes? Can't they all just be bound to one? Why not just own Strings?
-
-In the early days they were all bound to the `'static` lifetime. But there times when you want pull just a single a piece of information for an `App` or `Arg` at runtime or even dynamically, and therefore can't just use `'static`. 
-
-The reason for not using owned Strings was to try and keep `clap` competitive in the performance department. In nearly all benchmarks we've tested `clap` keeps up with naked parsing *while still providing all those features*. 99% of the settings and args use a lot of `'static` lifetimes and don't need to be re-allocated in order to be used.
-
 ### How many methods are there to create an App/Arg? 
 
 To build an `App` there are two:
@@ -54,3 +51,13 @@ There is another method in the works for both `App` and `Arg` using macros which
 There is only a default subcommand of `help` when other subcommands have been defined manually. So it's opt-in(ish), being that you only get a `help` subcommand if you're actually using subcommands. 
 
 Also, if the user defined a `help` subcommand themselves, the auto-generated one wouldn't be added (meaning it's only generated if the user hasn't defined one themselves). 
+
+
+Implementation
+--------------
+
+### Do App and Arg really need so many lifetimes? Can't they all just be bound to one? Why not just own Strings?
+
+In the early days they were all bound to the `'static` lifetime. But there times when you want pull just a single a piece of information for an `App` or `Arg` at runtime or even dynamically, and therefore can't just use `'static`. 
+
+The reason for not using owned Strings was to try and keep `clap` competitive in the performance department. In nearly all benchmarks we've tested `clap` keeps up with naked parsing *while still providing all those features*. 99% of the settings and args use a lot of `'static` lifetimes and don't need to be re-allocated in order to be used.
