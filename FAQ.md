@@ -32,7 +32,7 @@ This question has a two part answer; one for when you should use `clap` and anot
 
 #### Reasons to use `getopts`
  * You need absolutely as few allocations as possible and don't mind implementing nearly everything yourself
- * You want to portion of the arg parsing process to be very custom (again, implementing the details yourself)
+ * You want a portion of the arg parsing process to be very custom (again, implementing the details yourself)
 
 ### How many methods are there to create an App/Arg? 
 
