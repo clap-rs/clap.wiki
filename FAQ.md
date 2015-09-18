@@ -59,6 +59,6 @@ Implementation
 
 ### Do App and Arg really need so many lifetimes? Can't they all just be bound to one? Why not just own Strings?
 
-In the early days they were all bound to the `'static` lifetime. But there times when you want pull just a single a piece of information for an `App` or `Arg` at runtime or even dynamically, and therefore can't just use `'static`. 
+In the early days they were all bound to the `'static` lifetime. But there are times when you want pull just a single a piece of information for an `App` or `Arg` at runtime or even dynamically, and therefore can't just use `'static`.
 
-The reason for not using owned Strings was to try and keep `clap` competitive in the performance department. In nearly all benchmarks we've tested `clap` keeps up with naked parsing *while still providing all those features*. 99% of the settings and args use a lot of `'static` lifetimes and don't need to be re-allocated in order to be used.
+The reason for not using owned Strings was to try and keep `clap` competitive in the performance department. In nearly all benchmarks we've run, `clap` keeps up with naked parsing *while still providing all those features*. 99% of the settings and args use a lot of `'static` lifetimes and don't need to be re-allocated in order to be used.
