@@ -28,6 +28,7 @@ This question has a two part answer; one for when you should use `clap` and anot
 
 #### Reasons to `docopt`
  * You want *automatic* serialization of your arguments into Rust types (Although `clap` can do this, docopt is better at it)
+ * You are on nightly Rust and want the library to automatically generate an "arguments struct" from the matched args
  * You are porting an application which uses docopt and already have the usage string already defined
 
 #### Reasons to use `getopts`
