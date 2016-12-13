@@ -12,9 +12,9 @@ The simplest method of including `clap` with your application is to place it in 
 
 ```
 [dependencies]
-clap = "*"
+clap = "^2"
 ```
-Because `clap` is still pre-1.0 it's recommended to use the `"*"` version specifier in order to get the latest and greatest. `clap` is still undergoing rapid development which include various bug fixes. Because `clap` follows [semver](http://www.semver.org) I will maintain every effort to **not** make breaking changes without a substantial deprecation warning beforehand (unless the change is a security or severe bug fix).
+Because `clap`'s major version is 2 it's recommended to use the `"^2"` version specifier in order to stick to the current release and avoid breaking changes. `clap` is still undergoing rapid development which include various bug fixes. Because `clap` follows [semver](http://www.semver.org) I will maintain every effort to **not** make breaking changes without a substantial deprecation warning beforehand (unless the change is a security or severe bug fix).
 
 ### git with github.com
 
