@@ -1,0 +1,121 @@
+- [ ] ../clap/README.md
+    -[ ] 493:TODO-v3-beta: update
+- [ ] ../clap/TODO.md
+    -[ ] 2:TODO-v3-beta: update
+    -[ ] 4:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 5:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 6:TODO @release @docs
+    -[ ] 7:TODO @release @docs
+    -[ ] 8:TODO @release @docs
+    -[ ] 9:TODO @release @docs
+    -[ ] 10:TODO @release @docs
+    -[ ] 11:TODO @release @docs
+    -[ ] 12:TODO @release @docs
+    -[ ] 13:TODO @release @docs
+    -[ ] 14:TODO @release @docs
+    -[ ] 15:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 16:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 18:TODO: testing
+    -[ ] 21:TODO ::from(x), ::with_capacity(n) etc
+    -[ ] 22:TODO ::push_many([x, y])
+    -[ ] 23:TODO ::insert_keyset([Long, Key2])
+    -[ ] 24:TODO ::get_first([KeyA, KeyB])
+    -[ ] 25:TODO ::remove_many([KeyA, KeyB])
+    -[ ] 28:TODO: Docs
+    -[ ] 30:TODO @perf: cloning all these Apps isn't great, but since it's just displaying the
+    -[ ] 31:TODO @maybe: should be sc.id?
+    -[ ] 32:TODO: Add docs about having AllowNegativeNumbers and `-2` as a valid short
+    -[ ] 33:TODO @soundness: if doesn't have an equal, but requires equal is ValuesDone?!
+    -[ ] 34:TODO @docs @p4 docs should probably note that terminator doesn't get an index
+    -[ ] 36:TODO @question Shouldn't this be 1 if we're already adding a value to this arg?
+    -[ ] 38:TODO @maybe perhaps we could do some sort of ordering off of keys?
+    -[ ] 40:TODO: @refactor Do it in a more elegant way
+    -[ ] 41:TODO ERROR is here - groups allow one arg but this line disallows all group args
+    -[ ] 45:TODO @p2 @docs @v3-beta1: Write Docs
+    -[ ] 51:TODO: Uncomment to test yaml with 2 spaces https://github.com/chyh1990/yaml-rust/issues/101
+    -[ ] 53:TODO: Maybe make this public?
+    -[ ] 55:TODO @p6 @internal: Reorder alphabetically
+    -[ ] 57:TODO-v3: @docs write them...maybe rename
+    -[ ] 58:TODO-v3: @docs write them...maybe rename
+    -[ ] 60:TODO @perf @p4 @v3-beta: maybe extend_from_slice would be possible and perform better?
+    -[ ] 61:TODO-v3-alpha @docs @p2: write docs
+    -[ ] 65:TODO @p2 @docs @v3-beta1: Write Docs
+    -[ ] 66:TODO @docs @v3-beta: write better docs as ArgSettings is now critical
+    -[ ] 67:TODO @docs @v3-beta: write better docs as ArgSettings is now critical
+    -[ ] 70:TODO @soundness should probably be either multiple occurrences or multiple values and
+    -[ ] 19:FIXME: another test
+    -[ ] 26:FIXME (@CreepySkeleton): this seems useless
+    -[ ] 43:FIXME (@CreepySkeleton)
+    -[ ] 47:FIXME (@CreepySkeleton): current implementation requires us to
+    -[ ] 49:FIXME: This message has regressed after https://github.com/clap-rs/clap/pull/1856
+    -[ ] 62:FIXME (@CreepySkeleton): some of these variants are never constructed
+    -[ ] 63:FIXME: This could probably have been an iterator
+    -[ ] 68:FIXME: (@CreepySkeleton)
+- [ ] ../clap/src/derive.rs
+    -[ ] 25:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 36:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 48:TODO @release @docs
+    -[ ] 50:TODO @release @docs
+    -[ ] 56:TODO @release @docs
+    -[ ] 60:TODO @release @docs
+    -[ ] 62:TODO @release @docs
+    -[ ] 64:TODO @release @docs
+    -[ ] 68:TODO @release @docs
+    -[ ] 70:TODO @release @docs
+    -[ ] 73:TODO @release @docs
+    -[ ] 89:TODO (@CreepySkeleton): discover a way to avoid cloning here
+    -[ ] 98:TODO (@CreepySkeleton): discover a way to avoid cloning here
+- [ ] ../clap/src/mkeymap.rs
+    -[ ] 58:TODO ::from(x), ::with_capacity(n) etc
+    -[ ] 78:TODO ::push_many([x, y])
+    -[ ] 87:TODO ::insert_keyset([Long, Key2])
+    -[ ] 97:TODO ::get_first([KeyA, KeyB])
+    -[ ] 113:TODO ::remove_many([KeyA, KeyB])
+    -[ ] 19:FIXME (@CreepySkeleton): this seems useless
+- [ ] ../clap/src/lib.rs
+    -[ ] 474:TODO: testing
+    -[ ] 473:FIXME: another test
+- [ ] ../clap/clap_derive/tests/subcommands.rs
+    -[ ] 165:FIXME (@CreepySkeleton)
+- [ ] ../clap/src/parse/validator.rs
+    -[ ] 284:TODO: @refactor Do it in a more elegant way
+    -[ ] 304:TODO ERROR is here - groups allow one arg but this line disallows all group args
+- [ ] ../clap/src/output/help.rs
+    -[ ] 204:TODO @maybe perhaps we could do some sort of ordering off of keys?
+- [ ] ../clap/src/parse/parser.rs
+    -[ ] 851:TODO @perf: cloning all these Apps isn't great, but since it's just displaying the
+    -[ ] 1028:TODO @maybe: should be sc.id?
+    -[ ] 1176:TODO: Add docs about having AllowNegativeNumbers and `-2` as a valid short
+    -[ ] 1295:TODO @soundness: if doesn't have an equal, but requires equal is ValuesDone?!
+    -[ ] 1355:TODO @docs @p4 docs should probably note that terminator doesn't get an index
+- [ ] ../clap/tests/groups.rs
+    -[ ] 39:FIXME: This message has regressed after https://github.com/clap-rs/clap/pull/1856
+- [ ] ../clap/src/parse/arg_matcher.rs
+    -[ ] 140:TODO @question Shouldn't this be 1 if we're already adding a value to this arg?
+- [ ] ../clap/src/build/arg_group.rs
+    -[ ] 95:TODO @p2 @docs @v3-beta1: Write Docs
+- [ ] ../clap/src/util/fnv.rs
+    -[ ] 8:TODO: Docs
+- [ ] ../clap/tests/yaml.rs
+    -[ ] 11:TODO: Uncomment to test yaml with 2 spaces https://github.com/chyh1990/yaml-rust/issues/101
+- [ ] ../clap/clap_derive/tests/issues.rs
+    -[ ] 41:FIXME (@CreepySkeleton): current implementation requires us to
+- [ ] ../clap/src/parse/matches/matched_arg.rs
+    -[ ] 4:TODO: Maybe make this public?
+- [ ] ../clap/src/build/arg/settings.rs
+    -[ ] 36:TODO @p6 @internal: Reorder alphabetically
+- [ ] ../clap/src/build/arg/mod.rs
+    -[ ] 136:TODO @p2 @docs @v3-beta1: Write Docs
+    -[ ] 4081:TODO @docs @v3-beta: write better docs as ArgSettings is now critical
+    -[ ] 4097:TODO @docs @v3-beta: write better docs as ArgSettings is now critical
+    -[ ] 4122:FIXME: (@CreepySkeleton)
+- [ ] ../clap/src/build/app/mod.rs
+    -[ ] 747:TODO @perf @p4 @v3-beta: maybe extend_from_slice would be possible and perform better?
+    -[ ] 1244:TODO-v3-alpha @docs @p2: write docs
+    -[ ] 32:FIXME (@CreepySkeleton): some of these variants are never constructed
+    -[ ] 164:FIXME: This could probably have been an iterator
+- [ ] ../clap/src/build/app/settings.rs
+    -[ ] 1011:TODO-v3: @docs write them...maybe rename
+    -[ ] 1014:TODO-v3: @docs write them...maybe rename
+- [ ] ../clap/clap_generate/src/generators/shells/zsh.rs
+    -[ ] 363:TODO @soundness should probably be either multiple occurrences or multiple values and
