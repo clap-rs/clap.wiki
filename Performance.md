@@ -1,3 +1,3 @@
-## Performance Comparison by Version
+#### Per Version
 
 ![Graph](perf/clap_perf.png)
