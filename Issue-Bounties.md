@@ -1,10 +1,10 @@
-Conditions for fulfilling a bounty:
+#### Conditions for fulfilling a bounty:
 
 1. You should make a pull request which fixes the issue the bounty was promised for
 2. The pull request should be merged by one of the maintainers
 
 
-Below are the steps to redeem a bounty:
+#### Below are the steps to redeem a bounty:
 
 1. Go to https://opencollective.com/clap/expenses/new.
 2. Select **Invoice**.
