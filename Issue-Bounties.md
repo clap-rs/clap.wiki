@@ -13,3 +13,7 @@
 5. In **Amount**, write the amount that the issue promised _(Ex: 10)_
 6. Fill payment information and submit
 7. Wait for us to approve it
+
+#### Can I forgo the bounty?
+
+Yes, you can. In that case, you don't have to do anything except writing a comment on the issue saying that I do. The bounty will be reassigned to another issue.
